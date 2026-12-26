@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="acao_cima" />
+    <item type="id" name="acao_baixo" />
+    <item type="id" name="acao_esquerda" />
+    <item type="id" name="acao_direita" />
+</resources>

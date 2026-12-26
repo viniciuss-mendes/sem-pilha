@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#111C3A</color>
+    <color name="tecla">#1D2D57</color>
+    <color name="tecla_acesa">#33498A</color>
+    <color name="pilha">#FFC531</color>
+    <color name="ligar">#FF6352</color>
+    <color name="ok">#5EE29A</color>
+    <color name="texto">#F2F5FF</color>
+    <color name="apoio">#9FAFD8</color>
+</resources>

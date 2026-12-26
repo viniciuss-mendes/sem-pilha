@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pagina"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:focusableInTouchMode="true" android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:paddingTop="8dp" android:paddingBottom="14dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:orientation="vertical" android:paddingStart="5dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/app_name" android:textColor="@color/texto" android:textSize="24sp" android:textStyle="bold" />
+                <TextView android:id="@+id/estado" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="24dp" android:textColor="@color/apoio" android:textSize="13sp" />
+            </LinearLayout>
+            <ImageButton android:id="@+id/ajustes" android:layout_width="48dp" android:layout_height="48dp"
+                android:background="@drawable/toque" android:src="@drawable/ic_settings" android:contentDescription="Configurar a TV" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/conexao" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical"
+            android:paddingStart="5dp" android:paddingEnd="5dp">
+            <ImageView android:layout_width="104dp" android:layout_height="104dp" android:layout_gravity="center_horizontal"
+                android:src="@drawable/marca" android:importantForAccessibility="no" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+                android:gravity="center" android:text="Seu celular é o controle" android:textColor="@color/texto"
+                android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:id="@+id/aviso" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center" android:textColor="@color/apoio" android:textSize="16sp"
+                android:accessibilityLiveRegion="polite" />
+            <ProgressBar android:id="@+id/espera" android:layout_width="40dp" android:layout_height="40dp"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="16dp" android:visibility="gone" />
+
+            <LinearLayout android:id="@+id/caixaCodigo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <EditText android:id="@+id/codigo" style="@style/Campo" android:layout_height="68dp" android:gravity="center"
+                    android:hint="••••••" android:textSize="28sp" android:letterSpacing="0.3" android:maxLength="6"
+                    android:inputType="textCapCharacters|textNoSuggestions" android:imeOptions="actionDone" />
+                <TextView android:id="@+id/confirmar" style="@style/Principal" android:text="Confirmar código" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/procurar" style="@style/Principal" android:text="Procurar a TV" />
+            <TextView android:id="@+id/manual" style="@style/Atalho" android:text="Digitar o IP da TV" />
+
+            <LinearLayout android:id="@+id/caixaIp" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <EditText android:id="@+id/ip" style="@style/Campo" android:hint="IP da TV, ex.: 192.168.0.20" />
+                <EditText android:id="@+id/mac" style="@style/Campo" android:hint="MAC da TV (opcional)" android:inputType="textNoSuggestions" />
+                <TextView android:id="@+id/conectar" style="@style/Principal" android:text="Conectar" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/voltarControle" style="@style/Atalho" android:text="Voltar ao controle" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/controle" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical" android:visibility="gone">
+
+            <LinearLayout style="@style/Linha">
+            <ImageButton android:id="@+id/ligar" style="@style/Tecla" android:background="@drawable/tecla_ligar" android:src="@drawable/ic_power" android:contentDescription="Ligar ou desligar" />
+            <ImageButton android:id="@+id/mudo" style="@style/Tecla" android:src="@drawable/ic_mute" android:contentDescription="Mudo" />
+            <ImageButton android:id="@+id/entrada" style="@style/Tecla" android:src="@drawable/ic_source" android:contentDescription="Trocar entrada" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+                android:minHeight="@dimen/anel" android:layout_marginTop="@dimen/vao" android:gravity="center_vertical" android:baselineAligned="false" android:orientation="horizontal">
+            <LinearLayout style="@style/Balancim">
+                <ImageButton android:id="@+id/volMais" style="@style/BalancimTecla" android:src="@drawable/ic_plus" android:contentDescription="Aumentar volume" />
+                <TextView style="@style/BalancimNome" android:text="Vol" />
+                <ImageButton android:id="@+id/volMenos" style="@style/BalancimTecla" android:src="@drawable/ic_minus" android:contentDescription="Diminuir volume" />
+            </LinearLayout>
+                <app.sempilha.DpadView android:id="@+id/direcional" android:layout_width="0dp" android:layout_height="@dimen/anel"
+                    android:layout_weight="1" android:focusable="true" android:contentDescription="Direcional. Toque duas vezes para OK" />
+            <LinearLayout style="@style/Balancim">
+                <ImageButton android:id="@+id/canalMais" style="@style/BalancimTecla" android:src="@drawable/ic_up" android:contentDescription="Próximo canal" />
+                <TextView style="@style/BalancimNome" android:text="Canal" />
+                <ImageButton android:id="@+id/canalMenos" style="@style/BalancimTecla" android:src="@drawable/ic_down" android:contentDescription="Canal anterior" />
+            </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout style="@style/Linha">
+            <ImageButton android:id="@+id/voltar" style="@style/Tecla" android:src="@drawable/ic_back" android:contentDescription="Voltar" />
+            <ImageButton android:id="@+id/inicio" style="@style/Tecla" android:src="@drawable/ic_home" android:contentDescription="Início" />
+            <ImageButton android:id="@+id/opcoes" style="@style/Tecla" android:src="@drawable/ic_options" android:contentDescription="Opções" />
+            </LinearLayout>
+            <LinearLayout style="@style/Linha">
+            <ImageButton android:id="@+id/retroceder" style="@style/Tecla" android:src="@drawable/ic_rewind" android:contentDescription="Retroceder" />
+            <ImageButton android:id="@+id/tocar" style="@style/Tecla" android:src="@drawable/ic_play" android:contentDescription="Tocar ou pausar" />
+            <ImageButton android:id="@+id/avancar" style="@style/Tecla" android:src="@drawable/ic_forward" android:contentDescription="Avançar" />
+            </LinearLayout>
+            <LinearLayout style="@style/Linha" android:layout_marginTop="@dimen/vao_apps">
+            <TextView android:id="@+id/netflix" style="@style/App" android:text="Netflix" />
+            <TextView android:id="@+id/youtube" style="@style/App" android:text="YouTube" />
+            <TextView android:id="@+id/prime" style="@style/App" android:text="Prime Video" />
+            </LinearLayout>
+            <LinearLayout style="@style/Linha">
+            <TextView android:id="@+id/disney" style="@style/App" android:text="Disney+" />
+            <TextView android:id="@+id/globoplay" style="@style/App" android:text="Globoplay" />
+            <TextView android:id="@+id/spotify" style="@style/App" android:text="Spotify" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

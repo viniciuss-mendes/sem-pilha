@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="tecla">54dp</dimen>
+    <dimen name="anel">256dp</dimen>
+    <dimen name="app">50dp</dimen>
+    <dimen name="vao">10dp</dimen>
+    <dimen name="vao_apps">18dp</dimen>
+</resources>

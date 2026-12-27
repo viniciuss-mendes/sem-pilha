@@ -57,14 +57,6 @@ O APK sai em `build/sem-pilha.apk`. Na primeira execução é criada uma chave d
 
 Nada sai da sua rede. O app guarda no próprio celular o endereço da TV e a chave de pareamento.
 
-## Créditos
-
-- [androidtvremote2](https://github.com/tronikos/androidtvremote2), referência do protocolo Android TV Remote v2.
-- [philtv-js](https://www.npmjs.com/package/philtv-js), referência do pareamento JointSpace v6.
-- Fonte [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), sob a [SIL Open Font License](docs/FONTE-OFL.txt).
-
-Projeto independente, sem vínculo com Philips, Google ou os serviços citados. As marcas pertencem aos donos.
-
 ## Licença
 
 [MIT](LICENSE)
